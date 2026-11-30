@@ -2,7 +2,7 @@
 
 Units: hbar = 1. All operators act on n qubits, i.e. on C^(2^n).
 
-Conventions (following the assignment text):
+Conventions:
   * z = [[1, 0], [0, 0]] replaces the bit x_k, so the k-th Kronecker factor
     (1, 0)^T means x_k = 1 and (0, 1)^T means x_k = 0.  Basis state index j
     therefore does *not* equal the binary number x_1 x_2 ... x_n; it equals its

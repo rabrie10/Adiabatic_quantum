@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 import aqc  # noqa: E402
 
 
-def test_bit_convention_matches_assignment_example():
+def test_bit_convention_small_example():
     # S = {1,3,2}: x = 010 and its complement 101 are the optimal solutions.
     S = (1, 3, 2)
     labels = aqc.bitstring_labels(3)

@@ -33,7 +33,7 @@ plt.rcParams.update({
 C_OPT, C_OTHER, C_LINE = "#1f77b4", "#b0b0b0", "#d62728"
 
 INSTANCES = {
-    "toy": (1, 3, 2),                  # example from the assignment text
+    "toy": (1, 3, 2),                  # small example, used as a sanity check
     "main": (5, 8, 3, 9, 4, 7),        # unique optimum (up to complement)
     "degen": (2, 5, 7, 8, 10, 12),     # two distinct optimal partitions
 }

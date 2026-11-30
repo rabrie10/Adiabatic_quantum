@@ -1,6 +1,6 @@
 # Simulating adiabatic quantum computing — number partitioning
 
-ACIT4321 Quantum Information Technology, project assignment (autumn 2026).
+ACIT4321 Quantum Information Technology, project (autumn 2026).
 
 The system is evolved from the ground state of `H_i = -Σ X_k` to the ground state of
 `H_f = (C·I - 2 Σ s_k Z_k)^2` using `H(t) = (1-s)H_i + s H_f` with
